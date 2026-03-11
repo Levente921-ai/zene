@@ -7,6 +7,79 @@ body {
   max-width: 1000px;
   width: 80%;
   margin: auto;
+  font-size: 12px;
+  font-family: "Calibri", Garamond, "Comic Sans MS";
+}
+
+img {
+  padding: 15px;
+  width: 100%;
+}
+
+h1 {
+  padding-right: 500px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 30px;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+header {
+  padding: 3px;
+}
+
+nav {
+  background-image: url(kepek/bg-nav.png);
+  border: 20px;
+  margin-top: 3px;
+  background-size: cover;
+}
+
+nav ul {
+  padding: 0px;
+  margin: 0px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+nav li {
+  font-family: "Margarine", "cursive";
+  font-weight: bold;
+  font-size: 18px;
+  height: 45px;
+}
+
+.section2 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+
+article {
+  border-color: #999658;
+  padding: 5px;
+  border: dotted;
+  border-color: #5a4535;
+  font-family: "Margarine", "cursive";
+  background-color: rgba(190, 165, 50, 0.5);
+}
+
+article p {
+  font-size: large;
+}
+
+h1 {
+  color: darkcyan;
+  font-weight: bold;
+}
+
+h2 {
+  color: darkcyan;
+  font-weight: bold;
 }
 
 @media screen and (max-width: 768px) {
@@ -14,5 +87,17 @@ body {
     margin: 20px;
     padding: 15px;
     width: 100%;
+  }
+  nav ul {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .section2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  nav ul {
+    grid-template-columns: 1fr;
   }
 }
